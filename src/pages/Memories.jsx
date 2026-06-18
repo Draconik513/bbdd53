@@ -46,26 +46,28 @@ const Memories = ({ isIOS }) => {
              animate={{ opacity: 1, y: 0 }}
              transition={{ duration: 1, delay: 0.6 }}
            >
-             Maaf kalau selama ini aku pernah cuek 😞, terlalu sibuk 😔, atau kurang
-             peka sama perasaanmu 😢. Maaf kalau kadang aku bikin kamu kecewa, salah
-             paham, atau merasa sendiri 😓. Aku gak pernah berniat nyakitin kamu 🥺.
-             Semua itu karena aku manusia biasa yang masih belajar mencintaimu dengan
-             lebih baik 🤍.
+             Maaf kalau aku nggak bisa jadi apa yang kamu mau. Maaf kalau aku nggak sesuai ekspektasi kamu. Maaf kalau aku nggak kayak masa lalumu 😔
            </motion.p>
            <motion.p
              initial={{ opacity: 0, y: 20 }}
              animate={{ opacity: 1, y: 0 }}
              transition={{ duration: 1, delay: 1.2 }}
            >
-             Terima kasih sudah sabar, sudah tetap di sini 🫶. Aku akan terus belajar
-             jadi lebih baik lagi... untuk kamu 💗
+             Maaf kalau aku sering bikin kamu kesel hehe 😗🫶🏻 beberapa kali emang sengaja sih, biar diperhatiin.
            </motion.p>
            <motion.p
              initial={{ opacity: 0, y: 20 }}
              animate={{ opacity: 1, y: 0 }}
              transition={{ duration: 1, delay: 1.8 }}
            >
-             🙏🏻 Maaf ya, dan makasih karena kamu tetap percaya sama aku.
+             Maaf bikin kamu ceramahin aku terus. Tapi aku seneng kok kalau kamu marahin aku untuk hal baik, buat bikin aku jadi versi yang lebih baik lagi 😉😉
+           </motion.p>
+           <motion.p
+             initial={{ opacity: 0, y: 20 }}
+             animate={{ opacity: 1, y: 0 }}
+             transition={{ duration: 1, delay: 2.4 }}
+           >
+             Maaf untuk semua salahku, dan makasih banget udah mau ada di hidupku 🤍
            </motion.p>
          </div>
 
